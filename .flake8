@@ -1,0 +1,41 @@
+[flake8]
+# Максимальная длина строки (соответствует Black)
+max-line-length = 88
+
+# Игнорируемые ошибки
+ignore = 
+    # Пробелы вокруг бинарных операторов (Black управляет этим)
+    W503,
+    W504,
+    # Импорты не наверху файла (для скриптов и __init__.py)
+    E402,
+    # Лишние пробелы (Black управляет этим)
+    E203,
+    # Конфликты с Black
+    E501,
+
+# Какие файлы проверять
+exclude = 
+    .git,
+    __pycache__,
+    venv,
+    build,
+    dist,
+    *.egg-info,
+    .venv,
+    env,
+    migrations,
+    .pytest_cache,
+    .mypy_cache,
+    .tox,
+    .nox
+
+# Максимальная сложность
+max-complexity = 10
+
+# Допускать ли документацию
+docstring-convention = none
+
+# Показывать статистику
+statistics = True
+count = True

@@ -1,0 +1,36 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+ENV/
+
+# Python кэш
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyd
+*.pyo
+*.so
+.Python
+
+# Дистрибутивы
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+*.log
+.pre-commit-config.yaml.bak
+
+# Установщики
+get-pip.py
+
+# Временные файлы pre-commit
+pre-commit
+pre-commit-run-*
