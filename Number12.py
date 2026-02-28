@@ -1,8 +1,10 @@
-from fastapi import FastAPI
-from fastapi.responses import FileResponse
 import os
 
+from fastapi import FastAPI
+from fastapi.responses import FileResponse
+
 Number12 = FastAPI()
+
 
 @Number12.get("/")
 async def read_root():
